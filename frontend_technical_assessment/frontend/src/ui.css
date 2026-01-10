@@ -1,0 +1,120 @@
+.pipeline-ui-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* ReactFlow Custom Styling */
+.react-flow {
+  background-color: var(--color-bg-secondary);
+}
+
+.react-flow__edge-path {
+  stroke: var(--color-primary);
+  stroke-width: 2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: var(--color-primary-dark);
+  stroke-width: 3;
+}
+
+.react-flow__edge.animated .react-flow__edge-path {
+  stroke-dasharray: 5;
+  animation: dashdraw 0.5s linear infinite;
+}
+
+@keyframes dashdraw {
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+
+.react-flow__edge-text {
+  font-size: 12px;
+  fill: var(--color-text-secondary);
+}
+
+.react-flow__edge-textbg {
+  fill: var(--color-bg-primary);
+}
+
+/* Controls Styling */
+.react-flow-controls {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: var(--spacing-xs);
+}
+
+.react-flow-controls button {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-primary);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2px;
+  transition: all var(--transition-base);
+}
+
+.react-flow-controls button:hover {
+  background: var(--color-bg-tertiary);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.react-flow-controls button:active {
+  background: var(--color-primary);
+  color: var(--color-text-light);
+}
+
+/* MiniMap Styling */
+.react-flow-minimap {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.react-flow-minimap-mask {
+  fill: rgba(0, 0, 0, 0.1);
+}
+
+.react-flow-minimap-node {
+  fill: var(--color-primary);
+  stroke: var(--color-bg-primary);
+  stroke-width: 2;
+}
+
+/* Connection Line Styling */
+.react-flow__connection-line {
+  stroke: var(--color-primary);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+}
+
+.react-flow__connection-line.valid {
+  stroke: var(--color-success);
+}
+
+.react-flow__connection-line.invalid {
+  stroke: var(--color-error);
+}
+
+/* Node Selection */
+.react-flow__node.selected .base-node {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* Background Pattern */
+.react-flow__background {
+  opacity: 0.4;
+}
+
